@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-12-15T08:16:44+00:00",
+  "source": {
+    "name": "Nations unies, World Population Prospects 2024",
+    "urls": [
+      "https://ourworldindata.org/grapher/births-and-deaths-projected-to-2100.csv",
+      "https://ourworldindata.org/grapher/population-with-un-projections.csv"
+    ],
+    "names": "libellés français : Banque mondiale",
+    "scenario": "médian"
+  },
+  "countries_and_territories": 236,
+  "estimates_last_year": 2023,
+  "projections_last_year": 2100
+}

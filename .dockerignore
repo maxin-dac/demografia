@@ -1,0 +1,17 @@
+# Fichiers inutiles dans l'image Docker.
+.git
+.github
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+.mypy_cache
+docs
+tests
+Dockerfile
+.dockerignore
+README.md
+README.fr.md
+requirements-dev.txt

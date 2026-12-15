@@ -1,0 +1,238 @@
+iso3,name_fr,name_en,region_fr,is_aggregate
+ABW,Aruba,Aruba,Amérique latine et Caraïbes,False
+AFG,Afghanistan,Afghanistan,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+AGO,Angola,Angola,Afrique subsaharienne,False
+AIA,Anguilla,Anguilla,Amériques,False
+ALB,Albanie,Albania,Europe et Asie centrale,False
+AND,Andorre,Andorra,Europe et Asie centrale,False
+ARE,Émirats arabes unis,United Arab Emirates,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+ARG,Argentine,Argentina,Amérique latine et Caraïbes,False
+ARM,Arménie,Armenia,Europe et Asie centrale,False
+ASM,Samoa américaines,American Samoa,Asie de l’Est et Pacifique,False
+ATG,Antigua-et-Barbuda,Antigua and Barbuda,Amérique latine et Caraïbes,False
+AUS,Australie,Australia,Asie de l’Est et Pacifique,False
+AUT,Autriche,Austria,Europe et Asie centrale,False
+AZE,Azerbaïdjan,Azerbaijan,Europe et Asie centrale,False
+BDI,Burundi,Burundi,Afrique subsaharienne,False
+BEL,Belgique,Belgium,Europe et Asie centrale,False
+BEN,Bénin,Benin,Afrique subsaharienne,False
+BES,Bonaire (Pays-Bas caribéens),Bonaire (Pays-Bas caribéens),Amériques,False
+BFA,Burkina Faso,Burkina Faso,Afrique subsaharienne,False
+BGD,Bangladesh,Bangladesh,Asie du Sud,False
+BGR,Bulgarie,Bulgaria,Europe et Asie centrale,False
+BHR,Bahreïn,Bahrain,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+BHS,Bahamas,"Bahamas, The",Amérique latine et Caraïbes,False
+BIH,Bosnie-Herzégovine,Bosnia and Herzegovina,Europe et Asie centrale,False
+BLM,Saint-Barthélemy,Saint-Barthélemy,Amériques,False
+BLR,Bélarus,Belarus,Europe et Asie centrale,False
+BLZ,Belize,Belize,Amérique latine et Caraïbes,False
+BMU,Bermudes,Bermuda,Amérique du Nord,False
+BOL,Bolivie,Bolivia,Amérique latine et Caraïbes,False
+BRA,Brésil,Brazil,Amérique latine et Caraïbes,False
+BRB,Barbade,Barbados,Amérique latine et Caraïbes,False
+BRN,Brunéi Darussalam,Brunei Darussalam,Asie de l’Est et Pacifique,False
+BTN,Bhoutan,Bhutan,Asie du Sud,False
+BWA,Botswana,Botswana,Afrique subsaharienne,False
+CAF,République centrafricaine,Central African Republic,Afrique subsaharienne,False
+CAN,Canada,Canada,Amérique du Nord,False
+CHE,Suisse,Switzerland,Europe et Asie centrale,False
+CHL,Chili,Chile,Amérique latine et Caraïbes,False
+CHN,Chine,China,Asie de l’Est et Pacifique,False
+CIV,Côte d'Ivoire,Cote d'Ivoire,Afrique subsaharienne,False
+CMR,Cameroun,Cameroon,Afrique subsaharienne,False
+COD,"Congo, République démocratique du","Congo, Dem. Rep.",Afrique subsaharienne,False
+COG,"Congo, République du","Congo, Rep.",Afrique subsaharienne,False
+COK,Îles Cook,Îles Cook,Océanie,False
+COL,Colombie,Colombia,Amérique latine et Caraïbes,False
+COM,Comores,Comoros,Afrique subsaharienne,False
+CPV,Cabo Verde ,Cabo Verde,Afrique subsaharienne,False
+CRI,Costa Rica,Costa Rica,Amérique latine et Caraïbes,False
+CUB,Cuba,Cuba,Amérique latine et Caraïbes,False
+CUW,Curacao,Curacao,Amérique latine et Caraïbes,False
+CYM,Îles Caïmans,Cayman Islands,Amérique latine et Caraïbes,False
+CYP,Chypre,Cyprus,Europe et Asie centrale,False
+CZE,République tchèque,Czechia,Europe et Asie centrale,False
+DEU,Allemagne,Germany,Europe et Asie centrale,False
+DJI,Djibouti,Djibouti,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+DMA,Dominique,Dominica,Amérique latine et Caraïbes,False
+DNK,Danemark,Denmark,Europe et Asie centrale,False
+DOM,République dominicaine,Dominican Republic,Amérique latine et Caraïbes,False
+DZA,Algérie,Algeria,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+ECU,Équateur,Ecuador,Amérique latine et Caraïbes,False
+EGY,"Égypte, République arabe d’","Egypt, Arab Rep.","Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+ERI,Érythrée,Eritrea,Afrique subsaharienne,False
+ESH,Sahara occidental,Sahara occidental,Afrique,False
+ESP,Espagne,Spain,Europe et Asie centrale,False
+EST,Estonie,Estonia,Europe et Asie centrale,False
+ETH,Éthiopie,Ethiopia,Afrique subsaharienne,False
+FIN,Finlande,Finland,Europe et Asie centrale,False
+FJI,Fidji,Fiji,Asie de l’Est et Pacifique,False
+FLK,Îles Malouines,Îles Malouines,Amériques,False
+FRA,France,France,Europe et Asie centrale,False
+FRO,Îles Féroé,Faroe Islands,Europe et Asie centrale,False
+FSM,"Micronésie, États fédérés de","Micronesia, Fed. Sts.",Asie de l’Est et Pacifique,False
+GAB,Gabon,Gabon,Afrique subsaharienne,False
+GBR,Royaume-Uni,United Kingdom,Europe et Asie centrale,False
+GEO,Géorgie,Georgia,Europe et Asie centrale,False
+GGY,Guernesey,Guernesey,Europe,False
+GHA,Ghana,Ghana,Afrique subsaharienne,False
+GIB,Gibraltar,Gibraltar,Europe et Asie centrale,False
+GIN,Guinée,Guinea,Afrique subsaharienne,False
+GLP,Guadeloupe,Guadeloupe,Amériques,False
+GMB,Gambie,"Gambia, The",Afrique subsaharienne,False
+GNB,Guinée-Bissau,Guinea-Bissau,Afrique subsaharienne,False
+GNQ,Guinée équatoriale,Equatorial Guinea,Afrique subsaharienne,False
+GRC,Grèce,Greece,Europe et Asie centrale,False
+GRD,Grenade,Grenada,Amérique latine et Caraïbes,False
+GRL,Groenland,Greenland,Europe et Asie centrale,False
+GTM,Guatemala,Guatemala,Amérique latine et Caraïbes,False
+GUF,Guyane française,Guyane française,Amériques,False
+GUM,Guam,Guam,Asie de l’Est et Pacifique,False
+GUY,Guyana,Guyana,Amérique latine et Caraïbes,False
+HKG,"Chine, RAS de Hong Kong","Hong Kong SAR, China",Asie de l’Est et Pacifique,False
+HND,Honduras,Honduras,Amérique latine et Caraïbes,False
+HRV,Croatie,Croatia,Europe et Asie centrale,False
+HTI,Haïti,Haiti,Amérique latine et Caraïbes,False
+HUN,Hongrie,Hungary,Europe et Asie centrale,False
+IDN,Indonésie,Indonesia,Asie de l’Est et Pacifique,False
+IMN,Île de Man,Isle of Man,Europe et Asie centrale,False
+IND,Inde,India,Asie du Sud,False
+IRL,Irlande,Ireland,Europe et Asie centrale,False
+IRN,"Iran, République islamique d’","Iran, Islamic Rep.","Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+IRQ,Iraq,Iraq,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+ISL,Islande,Iceland,Europe et Asie centrale,False
+ISR,Israël,Israel,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+ITA,Italie,Italy,Europe et Asie centrale,False
+JAM,Jamaïque,Jamaica,Amérique latine et Caraïbes,False
+JEY,Jersey,Jersey,Europe,False
+JOR,Jordanie,Jordan,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+JPN,Japon,Japan,Asie de l’Est et Pacifique,False
+KAZ,Kazakhstan,Kazakhstan,Europe et Asie centrale,False
+KEN,Kenya,Kenya,Afrique subsaharienne,False
+KGZ,République kirghize,Kyrgyz Republic,Europe et Asie centrale,False
+KHM,Cambodge,Cambodia,Asie de l’Est et Pacifique,False
+KIR,Kiribati,Kiribati,Asie de l’Est et Pacifique,False
+KNA,Saint-Kitts-et-Nevis,St. Kitts and Nevis,Amérique latine et Caraïbes,False
+KOR,"Corée, République de","Korea, Rep.",Asie de l’Est et Pacifique,False
+KWT,Koweït,Kuwait,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+LAO,République démocratique populaire lao,Lao PDR,Asie de l’Est et Pacifique,False
+LBN,Liban,Lebanon,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+LBR,Libéria,Liberia,Afrique subsaharienne,False
+LBY,Libye,Libya,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+LCA,Sainte-Lucie,St. Lucia,Amérique latine et Caraïbes,False
+LIE,Liechtenstein,Liechtenstein,Europe et Asie centrale,False
+LKA,Sri Lanka,Sri Lanka,Asie du Sud,False
+LSO,Lesotho,Lesotho,Afrique subsaharienne,False
+LTU,Lituanie,Lithuania,Europe et Asie centrale,False
+LUX,Luxembourg,Luxembourg,Europe et Asie centrale,False
+LVA,Lettonie,Latvia,Europe et Asie centrale,False
+MAC,"Région administrative spéciale de Macao, Chine","Macao SAR, China",Asie de l’Est et Pacifique,False
+MAF,Saint-Martin (fr),St. Martin (French part),Amérique latine et Caraïbes,False
+MAR,Maroc,Morocco,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+MCO,Monaco,Monaco,Europe et Asie centrale,False
+MDA,Moldova,Moldova,Europe et Asie centrale,False
+MDG,Madagascar,Madagascar,Afrique subsaharienne,False
+MDV,Maldives,Maldives,Asie du Sud,False
+MEX,Mexique,Mexico,Amérique latine et Caraïbes,False
+MHL,Îles Marshall,Marshall Islands,Asie de l’Est et Pacifique,False
+MKD,Macédoine du Nord,North Macedonia,Europe et Asie centrale,False
+MLI,Mali,Mali,Afrique subsaharienne,False
+MLT,Malte,Malta,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+MMR,Myanmar,Myanmar,Asie de l’Est et Pacifique,False
+MNE,Monténégro,Montenegro,Europe et Asie centrale,False
+MNG,Mongolie,Mongolia,Asie de l’Est et Pacifique,False
+MNP,Mariannes,Northern Mariana Islands,Asie de l’Est et Pacifique,False
+MOZ,Mozambique,Mozambique,Afrique subsaharienne,False
+MRT,Mauritanie,Mauritania,Afrique subsaharienne,False
+MSR,Montserrat,Montserrat,Amériques,False
+MTQ,Martinique,Martinique,Amériques,False
+MUS,Maurice,Mauritius,Afrique subsaharienne,False
+MWI,Malawi,Malawi,Afrique subsaharienne,False
+MYS,Malaisie,Malaysia,Asie de l’Est et Pacifique,False
+MYT,Mayotte,Mayotte,Afrique,False
+NAM,Namibie,Namibia,Afrique subsaharienne,False
+NCL,Nouvelle-Calédonie,New Caledonia,Asie de l’Est et Pacifique,False
+NER,Niger,Niger,Afrique subsaharienne,False
+NGA,Nigéria,Nigeria,Afrique subsaharienne,False
+NIC,Nicaragua,Nicaragua,Amérique latine et Caraïbes,False
+NIU,Niue,Niue,Océanie,False
+NLD,Pays-Bas,Netherlands,Europe et Asie centrale,False
+NOR,Norvège,Norway,Europe et Asie centrale,False
+NPL,Népal,Nepal,Asie du Sud,False
+NRU,Naoero,Naoero,Asie de l’Est et Pacifique,False
+NZL,Nouvelle-Zélande,New Zealand,Asie de l’Est et Pacifique,False
+OMN,Oman,Oman,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+PAK,Pakistan,Pakistan,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+PAN,Panama,Panama,Amérique latine et Caraïbes,False
+PER,Pérou,Peru,Amérique latine et Caraïbes,False
+PHL,Philippines,Philippines,Asie de l’Est et Pacifique,False
+PLW,Palaos,Palau,Asie de l’Est et Pacifique,False
+PNG,Papouasie-Nouvelle-Guinée,Papua New Guinea,Asie de l’Est et Pacifique,False
+POL,Pologne,Poland,Europe et Asie centrale,False
+PRI,Puerto Rico (US),Puerto Rico (US),Amérique latine et Caraïbes,False
+PRK,"Corée, République démocratique de","Korea, Dem. People's Rep.",Asie de l’Est et Pacifique,False
+PRT,Portugal,Portugal,Europe et Asie centrale,False
+PRY,Paraguay,Paraguay,Amérique latine et Caraïbes,False
+PSE,Cisjordanie et Gaza,West Bank and Gaza,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+PYF,Polynésie française,French Polynesia,Asie de l’Est et Pacifique,False
+QAT,Qatar,Qatar,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+REU,La Réunion,La Réunion,Afrique,False
+ROU,Roumanie,Romania,Europe et Asie centrale,False
+RUS,Fédération de Russie,Russian Federation,Europe et Asie centrale,False
+RWA,Rwanda,Rwanda,Afrique subsaharienne,False
+SAU,Arabie saoudite,Saudi Arabia,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+SDN,Soudan,Sudan,Afrique subsaharienne,False
+SEN,Sénégal,Senegal,Afrique subsaharienne,False
+SGP,Singapour,Singapore,Asie de l’Est et Pacifique,False
+SHN,Sainte-Hélène,Sainte-Hélène,Afrique,False
+SLB,Îles Salomon,Solomon Islands,Asie de l’Est et Pacifique,False
+SLE,Sierra Leone,Sierra Leone,Afrique subsaharienne,False
+SLV,El Salvador,El Salvador,Amérique latine et Caraïbes,False
+SMR,Saint-Marin,San Marino,Europe et Asie centrale,False
+SOM,République fédérale de Somalie,"Somalia, Fed. Rep.",Afrique subsaharienne,False
+SPM,Saint-Pierre-et-Miquelon,Saint-Pierre-et-Miquelon,Amériques,False
+SRB,Serbie,Serbia,Europe et Asie centrale,False
+SSD,Soudan du Sud,South Sudan,Afrique subsaharienne,False
+STP,Sao Tomé-et-Principe,Sao Tome and Principe,Afrique subsaharienne,False
+SUR,Suriname,Suriname,Amérique latine et Caraïbes,False
+SVK,République slovaque,Slovak Republic,Europe et Asie centrale,False
+SVN,Slovénie,Slovenia,Europe et Asie centrale,False
+SWE,Suède,Sweden,Europe et Asie centrale,False
+SWZ,Eswatini,Eswatini,Afrique subsaharienne,False
+SXM,Sint Maarten (Dutch part),Sint Maarten (Dutch part),Amérique latine et Caraïbes,False
+SYC,Seychelles,Seychelles,Afrique subsaharienne,False
+SYR,République arabe syrienne,Syrian Arab Republic,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+TCA,Îles Turques-et-Caïques,Turks and Caicos Islands,Amérique latine et Caraïbes,False
+TCD,Tchad,Chad,Afrique subsaharienne,False
+TGO,Togo,Togo,Afrique subsaharienne,False
+THA,Thaïlande,Thailand,Asie de l’Est et Pacifique,False
+TJK,Tadjikistan,Tajikistan,Europe et Asie centrale,False
+TKL,Tokelau,Tokelau,Océanie,False
+TKM,Turkménistan,Turkmenistan,Europe et Asie centrale,False
+TLS,Timor-Leste,Timor-Leste,Asie de l’Est et Pacifique,False
+TON,Tonga,Tonga,Asie de l’Est et Pacifique,False
+TTO,Trinité-et-Tobago,Trinidad and Tobago,Amérique latine et Caraïbes,False
+TUN,Tunisie,Tunisia,"Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+TUR,Turquie,Turkiye,Europe et Asie centrale,False
+TUV,Tuvalu,Tuvalu,Asie de l’Est et Pacifique,False
+TWN,Taïwan,Taïwan,Asie,False
+TZA,Tanzanie,Tanzania,Afrique subsaharienne,False
+UGA,Ouganda,Uganda,Afrique subsaharienne,False
+UKR,Ukraine,Ukraine,Europe et Asie centrale,False
+URY,Uruguay,Uruguay,Amérique latine et Caraïbes,False
+USA,États-Unis,United States,Amérique du Nord,False
+UZB,Ouzbékistan,Uzbekistan,Europe et Asie centrale,False
+VAT,Vatican,Vatican,Europe,False
+VCT,Saint-Vincent-et-les Grenadines,St. Vincent and the Grenadines,Amérique latine et Caraïbes,False
+VEN,Venezuela,"Venezuela, RB",Amérique latine et Caraïbes,False
+VGB,Îles Vierges britanniques,British Virgin Islands,Amérique latine et Caraïbes,False
+VIR,Îles Vierges (EU),Virgin Islands (U.S.),Amérique latine et Caraïbes,False
+VNM,Viet Nam,Viet Nam,Asie de l’Est et Pacifique,False
+VUT,Vanuatu,Vanuatu,Asie de l’Est et Pacifique,False
+WLD,Monde,World,Monde,True
+WLF,Wallis-et-Futuna,Wallis-et-Futuna,Océanie,False
+WSM,Samoa,Samoa,Asie de l’Est et Pacifique,False
+YEM,"Yémen, Rép. du","Yemen, Rep.","Moyen-Orient, Afrique du Nord, Afghanistan et Pakistan",False
+ZAF,Afrique du Sud,South Africa,Afrique subsaharienne,False
+ZMB,Zambie,Zambia,Afrique subsaharienne,False
+ZWE,Zimbabwe,Zimbabwe,Afrique subsaharienne,False

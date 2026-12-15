@@ -1,0 +1,8 @@
+# Dépendances d'exécution de l'application Demografia.
+# Streamlit Community Cloud installe ce fichier automatiquement.
+# Streamlit 1.68 : version sur laquelle l'interface actuelle est testée
+# (grille responsive, métriques bordées, segmented control, st.logo SVG).
+streamlit>=1.68
+plotly>=5.22
+pandas>=2.0
+requests>=2.31

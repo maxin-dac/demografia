@@ -1,0 +1,48 @@
+name: "Données : actualisation"
+
+# L'ONU publie une nouvelle révision des Perspectives de la population
+# mondiale environ tous les deux ans (la révision 2026 a été repoussée à
+# 2027) ; deux passages par an suffisent, complétés par un déclenchement manuel.
+
+on:
+  schedule:
+    - cron: "0 6 15 1 *"
+    - cron: "0 6 15 7 *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    name: "Télécharger, valider et committer les données"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/fetch_data.py
+      - name: Committer les données actualisées
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Aucune nouvelle donnée à committer."
+          else
+            git commit -m "chore(data): actualisation des données ($(date +%F))"
+            git push
+          fi
+      - name: Résumé
+        run: |
+          echo "### Actualisation des données" >> $GITHUB_STEP_SUMMARY
+          echo "- Générée le : $(date -u +%F)" >> $GITHUB_STEP_SUMMARY
+          echo "- Pays et territoires : $(python -c "import json; print(json.load(open('data/_meta.json'))['countries_and_territories'])")" >> $GITHUB_STEP_SUMMARY
+          echo "- Estimations jusqu'à : $(python -c "import json; print(json.load(open('data/_meta.json'))['estimates_last_year'])")" >> $GITHUB_STEP_SUMMARY
