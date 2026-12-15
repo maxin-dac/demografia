@@ -69,7 +69,7 @@ Demografia puts these dynamics one click away: one indicator, one map, one count
 
 ## Live demo
 
-<a href="https://world-demografia.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> on Streamlit Community Cloud.
+<a href="https://demografia.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> on Streamlit Community Cloud.
 
 ## Local installation
 

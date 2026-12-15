@@ -69,7 +69,7 @@ Demografia met ces dynamiques à portée de clic : un indicateur, une carte, un 
 
 ## Démonstration en ligne
 
-<a href="https://world-demografia.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> sur Streamlit Community Cloud.
+<a href="https://demografia.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> sur Streamlit Community Cloud.
 
 ## Installation locale
 
