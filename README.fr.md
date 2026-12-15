@@ -4,8 +4,7 @@
 
 **Comprendre le solde naturel du monde, pays par pays.**
 
-Demografia suit le **solde naturel** - naissances moins décès - de 236 pays et
-territoires, des estimations de 1950 aux projections de 2100.
+Demografia suit le **solde naturel** - naissances moins décès - de 236 pays et territoires, des estimations de 1950 aux projections de 2100.
 
 Interface bilingue 🇫🇷/🇬🇧 · 236 pays et territoires · sources officielles ONU.
 
@@ -43,14 +42,9 @@ Interface bilingue 🇫🇷/🇬🇧 · 236 pays et territoires · sources offic
 
 ## Le projet
 
-La population d'un territoire croît naturellement quand les naissances
-dépassent les décès, recule dans le cas contraire. Ce basculement, déjà acquis
-dans une grande partie de l'Europe et de l'Asie de l'Est, s'étend peu à peu à
-d'autres régions du monde.
+La population d'un territoire croît naturellement quand les naissances dépassent les décès, recule dans le cas contraire. Ce basculement, déjà acquis dans une grande partie de l'Europe et de l'Asie de l'Est, s'étend peu à peu à d'autres régions du monde.
 
-Demografia met ces dynamiques à portée de clic : un indicateur, une carte, un
-pays, et l'on comprend en quelques secondes où la population progresse encore
-« naturellement » et où elle commence à reculer.
+Demografia met ces dynamiques à portée de clic : un indicateur, une carte, un pays, et l'on comprend en quelques secondes où la population progresse encore « naturellement » et où elle commence à reculer.
 
 ## Ce que montre l'application
 
@@ -60,10 +54,6 @@ pays, et l'on comprend en quelques secondes où la population progresse encore
 | **Carte mondiale** | Choroplèthe interactif (taux pour 1 000 hab. ou effectif absolu), curseur d'année 1950-2100, classements |
 | **Par pays** | Historique de chaque territoire, projections en pointillés, détection de l'année de bascule, export CSV |
 | **Comparer** | Jusqu'à huit territoires superposés (solde ou taux), tableau des dernières valeurs et des bascules |
-
-La barre latérale bascule l'interface entière du français vers l'anglais - et
-inversement - à tout moment : libellés, noms de pays, graphiques et formatage
-des nombres suivent la langue choisie, sans perdre la sélection en cours.
 
 ## Lire les chiffres
 
@@ -76,11 +66,6 @@ des nombres suivent la langue choisie, sans perdre la sélection en cours.
 | **Estimations / projections** | Séries ONU rétrospectives jusqu'en 2023 ; scénario médian au-delà, tracé en pointillés |
 | **Année de bascule** | Année où le solde devient durablement négatif (un creux isolé ne compte pas) |
 | **Couleurs de la carte** | Teal : naissances dominantes · corail : décès dominants · blanc : autour de zéro · gris : donnée absente |
-
-Deux territoires peuvent avoir le même solde brut sans vivre la même chose : le
-taux (‰) rapporte ce solde à la population et remet les choses à l'échelle. Les
-nombres suivent la langue de l'interface, avec l'espace fine insécable en
-français (`132 110 264`) et la virgule en anglais (`132,110,264`).
 
 ## Démonstration en ligne
 
@@ -113,54 +98,27 @@ docker run --rm -p 8501:8501 demografia
 | [Nations unies - *World Population Prospects 2024*](https://population.un.org/wpp), via les extractions CSV publiques d'[Our World in Data](https://ourworldindata.org/grapher/births-and-deaths-projected-to-2100) | Naissances, décès et population par pays : estimations 1950-2023 et projections 2024-2100 (scénario médian) |
 | [Banque mondiale](https://data.worldbank.org) | Libellés des pays en français et en anglais (aucune donnée démographique) |
 
-Les CSV sont figés dans le dépôt (`data/`) : l'application n'appelle aucun
-service externe au démarrage et fonctionne donc hors ligne.
-
 ## Actualisation des données
 
 ```bash
 python scripts/fetch_data.py
 ```
 
-Le script télécharge les extractions ONU, recalcule les indicateurs dérivés
-puis **valide** le résultat (pays couverts, profondeur des séries, cohérence
-des soldes, ordres de grandeur) : il échoue plutôt que d'écrire des données
-douteuses.
+Le script télécharge les extractions ONU, recalcule les indicateurs dérivés puis **valide** le résultat (pays couverts, profondeur des séries, cohérence des soldes, ordres de grandeur) : il échoue plutôt que d'écrire des données douteuses.
 
-Le workflow [`Données : actualisation`](.github/workflows/update-data.yml) fait
-tourner la même commande deux fois par an et committe le résultat.
+Le workflow [`Données : actualisation`](.github/workflows/update-data.yml) fait tourner la même commande deux fois par an et committe le résultat.
 
 ## Principes méthodologiques
 
-L'application ne fabrique aucune donnée. Naissances et décès sont les effectifs
-annuels publiés par l'ONU pour chaque pays et territoire ; le solde est leur
-différence, et le taux ce même solde ramené à 1 000 habitants. Les agrégats
-régionaux du fichier source sont écartés, à l'exception du total mondial (code
-`WLD`), réservé aux indicateurs de l'accueil.
-
-Une bascule n'est retenue que si le déficit se maintient jusqu'à la fin de la
-série. Le Rwanda de 1994, le déficit britannique de 1976 ou les pics de la
-COVID sont donc des accidents, pas des bascules : ils apparaissent dans les
-courbes, mais l'application ne les présente pas comme un retournement durable.
-
-Le script de préparation fusionne estimations et projections, puis vérifie le
-résultat avant d'écrire les CSV : nombre de pays couverts, profondeur des
-séries, cohérence `naissances − décès = solde`, ordres de grandeur du monde en
-2023. En cas d'incohérence, il s'arrête sans rien écrire.
+- L'application ne fabrique aucune donnée. Naissances et décès sont les effectifs annuels publiés par l'ONU pour chaque pays et territoire ; le solde est leur différence, et le taux ce même solde ramené à 1 000 habitants. Les agrégats régionaux du fichier source sont écartés, à l'exception du total mondial (code `WLD`), réservé aux indicateurs de l'accueil.
+- Le script de préparation fusionne estimations et projections, puis vérifie le résultat avant d'écrire les CSV : nombre de pays couverts, profondeur des séries, cohérence `naissances − décès = solde`, ordres de grandeur du monde en 2023. En cas d'incohérence, il s'arrête sans rien écrire.
 
 ## Limites assumées
 
-- Les valeurs postérieures à 2023 sont des **projections**, pas des
-  prévisions : elles dépendent d'hypothèses de fécondité, de mortalité et de
-  migration, et sont clairement signalées dans l'interface (pointillés,
-  mentions). Le scénario affiché est le scénario médian.
-- La **révision 2026** des Perspectives de la population mondiale a été
-  repoussée à 2027 par l'ONU : la révision 2024 reste la plus récente.
-- Le solde naturel **ne tient pas compte des migrations** : une population peut
-  augmenter malgré un solde négatif (immigration) ou diminuer malgré un solde
-  positif (émigration).
-- Les frontières et définitions de territoires varient d'une source à l'autre :
-  les chiffres peuvent donc légèrement différer d'autres sites démographiques.
+- Les valeurs postérieures à 2023 sont des **projections**, pas des prévisions : elles dépendent d'hypothèses de fécondité, de mortalité et de migration, et sont clairement signalées dans l'interface (pointillés, mentions). Le scénario affiché est le scénario médian.
+- La **révision 2026** des Perspectives de la population mondiale a été repoussée à 2027 par l'ONU : la révision 2024 reste la plus récente.
+- Le solde naturel **ne tient pas compte des migrations** : une population peut augmenter malgré un solde négatif (immigration) ou diminuer malgré un solde positif (émigration).
+- Les frontières et définitions de territoires varient d'une source à l'autre : les chiffres peuvent donc légèrement différer d'autres sites démographiques.
 
 ## Structure du projet
 
@@ -207,6 +165,4 @@ Maxime NDACLEU - Data Analyst & BI
 
 ## Licence
 
-Code sous licence [MIT](LICENSE). Données : Nations unies (*World Population
-Prospects*, réutilisation libre avec attribution) et Banque mondiale pour les
-libellés des pays.
+Code sous licence [MIT](LICENSE). Données : Nations unies (*World Population Prospects*, réutilisation libre avec attribution) et Banque mondiale pour les libellés des pays.

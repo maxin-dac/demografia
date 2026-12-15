@@ -4,11 +4,9 @@
 
 **Making sense of the world's natural balance, country by country.**
 
-Demografia tracks the **natural balance** - births minus deaths - of 236
-countries and territories, from 1950 estimates to 2100 projections.
+Demografia tracks the **natural balance** - births minus deaths - of 236 countries and territories, from 1950 estimates to 2100 projections.
 
-Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Official UN
-sources.
+Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Official UN sources.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Streamlit-1.68%2B-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
@@ -44,13 +42,9 @@ sources.
 
 ## The project
 
-A territory's population grows naturally when births outnumber deaths, and
-shrinks when they don't. That tipping point is already behind much of Europe
-and East Asia, and it is spreading to other regions of the world.
+A territory's population grows naturally when births outnumber deaths, and shrinks when they don't. That tipping point is already behind much of Europe and East Asia, and it is spreading to other regions of the world.
 
-Demografia puts these dynamics one click away: one indicator, one map, one
-country, and you can see in seconds where the population is still growing
-"naturally" and where it has started to decline.
+Demografia puts these dynamics one click away: one indicator, one map, one country, and you can see in seconds where the population is still growing "naturally" and where it has started to decline.
 
 ## What the app shows
 
@@ -60,10 +54,6 @@ country, and you can see in seconds where the population is still growing
 | **World map** | Interactive choropleth (rate per 1,000 inhabitants or absolute balance), year slider 1950-2100, rankings |
 | **By country** | History of each territory, dashed projections, tipping-year detection, CSV export |
 | **Compare** | Up to eight territories overlaid (balance or rate), a table of latest values and tipping years |
-
-The sidebar switches the whole interface between French and English - and back
-- at any time: labels, country names, charts and number formatting follow the
-selected language, without losing your current selection.
 
 ## Reading the numbers
 
@@ -76,11 +66,6 @@ selected language, without losing your current selection.
 | **Estimates / projections** | UN retrospective series up to 2023; medium scenario beyond, drawn as dashed lines |
 | **Tipping year** | The year the balance becomes durably negative (an isolated dip does not count) |
 | **Map colours** | Teal: births dominate · coral: deaths dominate · white: around zero · grey: no data |
-
-Two territories can share the same raw balance without living the same story:
-the rate (‰) scales that balance to the population. Numbers follow the
-interface language, with a thin no-break space in French (`132 110 264`) and
-commas in English (`132,110,264`).
 
 ## Live demo
 
@@ -113,52 +98,28 @@ docker run --rm -p 8501:8501 demografia
 | [United Nations - *World Population Prospects 2024*](https://population.un.org/wpp), via the public CSV extracts from [Our World in Data](https://ourworldindata.org/grapher/births-and-deaths-projected-to-2100) | Births, deaths and population by country: 1950-2023 estimates and 2024-2100 projections (medium scenario) |
 | [World Bank](https://data.worldbank.org) | Country labels in French and English (no demographic data) |
 
-The CSVs are frozen inside the repository (`data/`): the app makes no external
-request at startup and therefore works offline.
-
 ## Data refresh
 
 ```bash
 python scripts/fetch_data.py
 ```
 
-The script downloads the UN extracts, recomputes the derived indicators and
-then **validates** the result (countries covered, series depth, balance
-consistency, orders of magnitude): it fails rather than writing doubtful data.
+The script downloads the UN extracts, recomputes the derived indicators and then **validates** the result (countries covered, series depth, balance consistency, orders of magnitude): it fails rather than writing doubtful data.
 
-The [`Data refresh`](.github/workflows/update-data.yml) workflow runs the same
-command twice a year and commits the result.
+The [`Data refresh`](.github/workflows/update-data.yml) workflow runs the same command twice a year and commits the result.
 
 ## Methodological principles
 
-The app invents no data. Births and deaths are the annual counts published by
-the UN for each country and territory; the balance is their difference, and
-the rate is that same balance per 1,000 inhabitants. The source file's regional
-aggregates are discarded, except for the world total (`WLD` code), which is
+- The app invents no data. Births and deaths are the annual counts published by the UN for each country and territory. The balance is their difference, and the rate is that same balance per 1,000 inhabitants. The source file's regional aggregates are discarded, except for the world total (`WLD` code), which is
 reserved for the home-page indicators.
-
-A tipping point is only kept when the deficit lasts until the end of the
-series. Rwanda in 1994, the 1976 UK deficit or the COVID peaks are therefore
-accidents, not tipping points: they show up in the curves, but the app does
-not present them as a lasting reversal.
-
-The preparation script merges estimates and projections, then checks the
-result before writing the CSVs: number of countries covered, series depth,
-`births − deaths = balance` consistency, orders of magnitude for the world in
-2023. On any inconsistency it stops without writing anything.
+- The preparation script merges estimates and projections, then checks the result before writing the CSVs: number of countries covered, series depth, `births − deaths = balance` consistency, orders of magnitude for the world in 2023. On any inconsistency it stops without writing anything.
 
 ## Assumed limitations
 
-- Values after 2023 are **projections**, not forecasts: they rest on
-  fertility, mortality and migration assumptions, and are clearly flagged in
-  the interface (dashed lines, notes). The scenario shown is the medium one.
-- The **2026 revision** of the World Population Prospects was postponed to
-  2027 by the UN: the 2024 revision remains the most recent.
-- The natural balance **ignores migration**: a population can grow despite a
-  negative balance (immigration) or shrink despite a positive one
-  (emigration).
-- Borders and territory definitions differ between sources, so figures can
-  differ slightly from other demographic sites.
+- Values after 2023 are **projections**, not forecasts: they rest on fertility, mortality and migration assumptions, and are clearly flagged in the interface (dashed lines, notes). The scenario shown is the medium one.
+- The **2026 revision** of the World Population Prospects was postponed to 2027 by the UN: the 2024 revision remains the most recent.
+- The natural balance **ignores migration**: a population can grow despite a negative balance (immigration) or shrink despite a positive one (emigration).
+- Borders and territory definitions differ between sources, so figures can differ slightly from other demographic sites.
 
 ## Project structure
 
@@ -205,6 +166,4 @@ Maxime NDACLEU - Data Analyst & BI
 
 ## License
 
-Code under the [MIT license](LICENSE). Data: United Nations (*World Population
-Prospects*, free reuse with attribution) and the World Bank for country
-labels.
+Code under the [MIT license](LICENSE). Data: United Nations (*World Population Prospects*, free reuse with attribution) and the World Bank for country labels.
