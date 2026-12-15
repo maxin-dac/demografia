@@ -1,27 +1,51 @@
 [theme]
 base = "light"
-primaryColor = "#4F46E5"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F5F5FA"
-textColor = "#1F2430"
-linkColor = "#4338CA"
-borderColor = "#E4E4EF"
 # Police native du système : aucun téléchargement de police externe.
 font = "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
 codeFont = "'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace"
-baseRadius = "8px"
+baseRadius = "10px"
 buttonRadius = "8px"
 # Valeurs de KPI plus compactes : les effectifs mondiaux (9 à 10 chiffres)
 # doivent tenir entièrement dans les cartes de 4 colonnes.
 metricValueFontSize = "1.75rem"
 metricValueFontWeight = 600
+# Échelle typographique resserrée, adaptée à une application de données.
+headingFontSizes = ["2.1rem", "1.55rem", "1.25rem", "1.05rem", "0.95rem", "0.85rem"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
 paddingTop = "2rem"
 paddingBottom = "2.5rem"
 
-[theme.sidebar]
-backgroundColor = "#F7F7FB"
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F7FB"
+textColor = "#1B1F2A"
+linkColor = "#4338CA"
+borderColor = "#E5E7F0"
+dataframeHeaderBackgroundColor = "#F6F7FB"
+dataframeHeaderTextColor = "#3F4756"
+
+[theme.dark]
+primaryColor = "#6366F1"
+backgroundColor = "#0E1015"
+secondaryBackgroundColor = "#161922"
+textColor = "#E6E8F0"
+linkColor = "#A5B4FC"
+borderColor = "#262B38"
+dataframeHeaderBackgroundColor = "#161922"
+dataframeHeaderTextColor = "#C7CBD6"
+
+[theme.light.sidebar]
+backgroundColor = "#F8F8FC"
 secondaryBackgroundColor = "#FFFFFF"
-borderColor = "#E7E7F1"
+borderColor = "#ECEDF4"
+paddingTop = "1.25rem"
+paddingBottom = "1.5rem"
+
+[theme.dark.sidebar]
+backgroundColor = "#11131A"
+secondaryBackgroundColor = "#1A1D27"
+borderColor = "#252A37"
 paddingTop = "1.25rem"
 paddingBottom = "1.5rem"
 

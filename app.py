@@ -10,17 +10,27 @@ if str(ROOT) not in sys.path:
 from src import __version__  # noqa: E402
 from src.i18n import LANGUAGES, t  # noqa: E402
 
-# Wordmark de la barre latérale : petit graphique à barres + nom de l'app.
-LOGO = """
+
+def _wordmark(text_color: str) -> str:
+    """Logo de la barre latérale : graphique à barres + nom de l'app."""
+    return f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="152" height="32" viewBox="0 0 152 32">
   <rect x="0" y="2" width="28" height="28" rx="9" fill="#4F46E5"/>
   <rect x="7" y="17" width="3.6" height="7" rx="1.8" fill="#FFFFFF"/>
   <rect x="12.2" y="12" width="3.6" height="12" rx="1.8" fill="#FFFFFF"/>
   <rect x="17.4" y="7" width="3.6" height="17" rx="1.8" fill="#FFFFFF"/>
   <text x="36" y="22.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
-        font-size="18" font-weight="600" letter-spacing="-0.3" fill="#26292F">Demografia</text>
+        font-size="18" font-weight="600" letter-spacing="-0.3" fill="{text_color}">Demografia</text>
 </svg>
 """
+
+
+def _is_dark() -> bool:
+    """Apparence active ; faux hors d'une exécution Streamlit (tests)."""
+    try:
+        return st.context.theme.type == "dark"
+    except Exception:
+        return False
 
 if "lang_choice" in st.session_state:
     st.session_state.lang = LANGUAGES[st.session_state["lang_choice"]]
@@ -50,9 +60,14 @@ st.html(
     """
 )
 
-st.logo(LOGO, size="large", icon_image=":material/analytics:")
+st.logo(
+    _wordmark("#F2F3F8") if _is_dark() else _wordmark("#26292F"),
+    size="large",
+    icon_image=":material/analytics:",
+)
 
 with st.sidebar:
+    st.caption(t("baseline"))
     current_lang = st.session_state.get("lang", "fr")
     choice = st.segmented_control(
         "Langue / Language",
@@ -67,7 +82,6 @@ with st.sidebar:
     )
     if choice:
         st.session_state.lang = LANGUAGES[choice]
-    st.caption(t("baseline"))
 
 st.navigation(
     [

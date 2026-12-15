@@ -1,5 +1,6 @@
 import streamlit as st
 
+from src import config
 from src.charts import world_choropleth
 from src.data import estimates_last_year, load_balance, load_countries
 from src.i18n import fmt_float, fmt_int, get_lang, name_column, t
@@ -25,19 +26,26 @@ metric_labels = {"rate": t("metric_rate"), "absolute": t("metric_absolute")}
 widget_key = f"map_metric_{get_lang()}"
 if "map_metric" in st.session_state and widget_key not in st.session_state:
     st.session_state[widget_key] = st.session_state["map_metric"]
-metric = st.selectbox(
-    t("metric_label"),
-    ["rate", "absolute"],
-    format_func=lambda code: metric_labels[code],
-    help=t("metric_help"),
-    key=widget_key,
-)
-st.session_state["map_metric"] = metric
 
 available_years = sorted(territories["year"].unique())
-year = st.select_slider(
-    t("year_label"), options=available_years, value=last_est, key="map_year"
-)
+
+col_metric, col_year = st.columns([1, 2], vertical_alignment="bottom")
+with col_metric:
+    metric = st.selectbox(
+        t("metric_label"),
+        ["rate", "absolute"],
+        format_func=lambda code: metric_labels[code],
+        help=t("metric_help"),
+        key=widget_key,
+    )
+with col_year:
+    year = st.select_slider(
+        t("year_label"),
+        options=available_years,
+        value=last_est,
+        key="map_year",
+    )
+st.session_state["map_metric"] = metric
 
 year_data = territories[
     territories["year"] == year
@@ -47,10 +55,14 @@ if year_data.empty:
     st.warning(t("no_data_year", year=year))
     st.stop()
 
-st.plotly_chart(world_choropleth(year_data, metric), width="stretch")
-
-period = t("period_proj") if year > last_est else t("period_est")
-st.caption(t("map_caption", period=period, year=year))
+with st.container(border=True):
+    st.plotly_chart(
+        world_choropleth(year_data, metric),
+        width="stretch",
+        config=config.PLOTLY_CONFIG,
+    )
+    period = t("period_proj") if year > last_est else t("period_est")
+    st.caption(t("map_caption", period=period, year=year))
 
 st.subheader(t("ranking", year=year))
 ranked = year_data.sort_values("balance", ascending=False)

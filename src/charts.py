@@ -1,5 +1,6 @@
 import pandas as pd
 import plotly.graph_objects as go
+import streamlit as st
 from plotly.subplots import make_subplots
 
 from src import config
@@ -7,12 +8,55 @@ from src.data import nice_cap
 from src.i18n import fmt_float, fmt_int, get_lang, t
 
 
+def _is_dark() -> bool:
+    """Apparence active ; faux hors d'une exécution Streamlit (tests)."""
+    try:
+        return st.context.theme.type == "dark"
+    except Exception:
+        return False
+
+
+def _tokens() -> dict:
+    """Couleurs des graphiques, adaptées à l'apparence active."""
+    if _is_dark():
+        return {
+            "template": "plotly_dark",
+            "ink": "#E6E8F0",
+            "grid": "rgba(255,255,255,0.12)",
+            "hover_bg": "#1A1D27",
+            "hover_border": "#2A2E3C",
+            "land": "#242833",
+            "lake": "#0E1015",
+            "map_border": "#0E1015",
+        }
+    return {
+        "template": "plotly_white",
+        "ink": config.INK_COLOR,
+        "grid": config.GRID_COLOR,
+        "hover_bg": "#FFFFFF",
+        "hover_border": "#E5E7F0",
+        "land": config.NO_DATA_LAND,
+        "lake": "#FFFFFF",
+        "map_border": "#FFFFFF",
+    }
+
+
 def _style(fig: go.Figure) -> go.Figure:
+    tokens = _tokens()
     fig.update_layout(
-        template="plotly_white",
-        font={"family": config.FONT_FAMILY, "size": 13, "color": config.INK_COLOR},
+        template=tokens["template"],
+        font={"family": config.FONT_FAMILY, "size": 13, "color": tokens["ink"]},
         margin={"l": 70, "r": 28, "t": 30, "b": 34},
         hovermode="x unified",
+        hoverlabel={
+            "bgcolor": tokens["hover_bg"],
+            "bordercolor": tokens["hover_border"],
+            "font": {
+                "family": config.FONT_FAMILY,
+                "size": 12,
+                "color": tokens["ink"],
+            },
+        },
         showlegend=True,
         legend={
             "orientation": "h",
@@ -20,10 +64,14 @@ def _style(fig: go.Figure) -> go.Figure:
             "y": 1.02,
             "x": 0,
             "bgcolor": "rgba(0,0,0,0)",
+            "font": {"size": 12},
+            "itemsizing": "constant",
         },
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
     )
     fig.update_xaxes(showgrid=False, zeroline=False)
-    fig.update_yaxes(gridcolor=config.GRID_COLOR, zeroline=False, tickangle=0)
+    fig.update_yaxes(gridcolor=tokens["grid"], zeroline=False, tickangle=0)
     return fig
 
 
@@ -100,13 +148,14 @@ def balance_history_chart(history: pd.DataFrame) -> go.Figure:
             x=history["year"],
             y=balance,
             name=t("legend_balance"),
-            marker_color=colors,
+            marker={"color": colors, "line": {"width": 0}},
             text=[fmt_int(v) for v in balance],
             hovertemplate="%{text}<extra>" + t("legend_balance") + "</extra>",
         ),
         2,
         1,
     )
+    fig.add_hline(y=0, line_width=1, line_color=_tokens()["grid"], row=2, col=1)
 
     fig.update_yaxes(title_text=t("axis_people"), row=1, col=1)
     fig.update_yaxes(title_text=t("axis_balance"), row=2, col=1)
@@ -181,13 +230,14 @@ def compare_history_chart(
                 )
             )
 
-    fig.add_hline(y=0, line_color=config.GRID_COLOR, line_width=1)
+    fig.add_hline(y=0, line_color=_tokens()["grid"], line_width=1)
     fig.update_yaxes(title_text=t("col_rate_short") if is_rate else t("axis_balance"))
     fig.update_layout(height=480)
     return _style(fig)
 
 
 def world_choropleth(df_year: pd.DataFrame, metric: str) -> go.Figure:
+    tokens = _tokens()
     if metric == "rate":
         values = df_year["rate_1k"]
         cap = config.RATE_MAP_CAP
@@ -211,23 +261,33 @@ def world_choropleth(df_year: pd.DataFrame, metric: str) -> go.Figure:
                 "title": {"text": colorbar_title, "font": {"size": 11}},
                 "len": 0.75,
                 "thickness": 14,
+                "outlinewidth": 0,
+                "tickfont": {"size": 10},
             },
-            marker={"line": {"color": "#FFFFFF", "width": 0.4}},
+            marker={"line": {"color": tokens["map_border"], "width": 0.4}},
         )
     )
     fig.update_layout(
+        template=tokens["template"],
         geo={
             "projection": {"type": "natural earth"},
             "showframe": False,
             "showcoastlines": False,
-            "landcolor": config.NO_DATA_LAND,
+            "landcolor": tokens["land"],
             "showlakes": True,
-            "lakecolor": "#FFFFFF",
+            "lakecolor": tokens["lake"],
+            "bgcolor": "rgba(0,0,0,0)",
             "lonaxis": {"range": [-165, 180]},
             "lataxis": {"range": [-55, 75]},
         },
         margin={"l": 0, "r": 0, "t": 0, "b": 0},
         height=560,
-        font={"family": config.FONT_FAMILY, "size": 13},
+        font={"family": config.FONT_FAMILY, "size": 13, "color": tokens["ink"]},
+        hoverlabel={
+            "bgcolor": tokens["hover_bg"],
+            "bordercolor": tokens["hover_border"],
+            "font": {"family": config.FONT_FAMILY, "size": 12},
+        },
+        paper_bgcolor="rgba(0,0,0,0)",
     )
     return fig

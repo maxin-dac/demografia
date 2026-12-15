@@ -1,6 +1,7 @@
 import pandas as pd
 import streamlit as st
 
+from src import config
 from src.charts import balance_history_chart
 from src.data import estimates_last_year, flip_year, load_balance, load_countries
 from src.i18n import (
@@ -122,8 +123,13 @@ st.caption(
     )
 )
 
-st.plotly_chart(balance_history_chart(history), width="stretch")
-st.caption(t("chart_caption", year=last_est))
+with st.container(border=True):
+    st.plotly_chart(
+        balance_history_chart(history),
+        width="stretch",
+        config=config.PLOTLY_CONFIG,
+    )
+    st.caption(t("chart_caption", year=last_est))
 
 with st.expander(t("raw_data"), icon=":material/table_chart:"):
     export = history.drop(columns=["is_aggregate"])

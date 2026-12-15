@@ -84,8 +84,13 @@ if pd.notna(world_flip):
         )
     )
 
-st.plotly_chart(balance_history_chart(world), width="stretch")
-st.caption(t("chart_caption", year=last_est))
+with st.container(border=True):
+    st.plotly_chart(
+        balance_history_chart(world),
+        width="stretch",
+        config=config.PLOTLY_CONFIG,
+    )
+    st.caption(t("chart_caption", year=last_est))
 
 st.subheader(t("extremes", year=last_est))
 ranked = year_slice.sort_values("balance", ascending=False)

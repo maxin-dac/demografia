@@ -51,4 +51,11 @@ COLORSCALE_BALANCE = [
     [1.00, "#0E7C6E"],
 ]
 
+# Barre d'outils Plotly réduite à l'essentiel (pas de logo, pas de sélection).
+PLOTLY_CONFIG = {
+    "displaylogo": False,
+    "displayModeBar": "hover",
+    "modeBarButtonsToRemove": ["select2d", "lasso2d", "autoScale2d"],
+}
+
 RATE_MAP_CAP = 25.0
