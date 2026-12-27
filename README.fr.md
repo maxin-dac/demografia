@@ -26,6 +26,7 @@ Interface bilingue 🇫🇷/🇬🇧 · 236 pays et territoires · sources offic
 ## Table des matières
 
 - [Le projet](#le-projet)
+- [Questions auxquelles répond le projet](#questions-auxquelles-répond-le-projet)
 - [Ce que montre l'application](#ce-que-montre-lapplication)
 - [Lire les chiffres](#lire-les-chiffres)
 - [Démonstration en ligne](#démonstration-en-ligne)
@@ -45,6 +46,16 @@ Interface bilingue 🇫🇷/🇬🇧 · 236 pays et territoires · sources offic
 La population d'un territoire croît naturellement quand les naissances dépassent les décès, recule dans le cas contraire. Ce basculement, déjà acquis dans une grande partie de l'Europe et de l'Asie de l'Est, s'étend peu à peu à d'autres régions du monde.
 
 Demografia met ces dynamiques à portée de clic : un indicateur, une carte, un pays, et l'on comprend en quelques secondes où la population progresse encore « naturellement » et où elle commence à reculer.
+
+## Questions auxquelles répond le projet
+
+Un territoire gagne-t-il ou perd-il des habitants au seul jeu des naissances et des décès ? Demografia répond à cette question pour 236 pays et territoires, à partir des séries publiées par les Nations unies depuis 1950.
+
+La carte mondiale identifie les territoires dont le solde naturel reste positif, ceux entrés en déclin et l'évolution de cette frontière d'une année à l'autre. La comparaison peut s'effectuer en taux, pour neutraliser les différences de taille, ou en volume, pour mesurer l'ampleur réelle de chaque dynamique. Les classements associés permettent d'en suivre les recompositions au fil des décennies.
+
+La page par pays précise, pour chaque territoire, la date à partir de laquelle les décès dépassent durablement les naissances, distingue les creux passagers d'une véritable inversion de tendance et présente les projections des Nations unies jusqu'en 2100. Le comparateur confronte jusqu'à huit territoires afin d'établir lesquels basculent en premier et à quel rythme.
+
+Le périmètre est également explicite. Le solde naturel ne tient pas compte des migrations : une population peut croître malgré un solde négatif, ou reculer malgré un solde positif. Les valeurs postérieures à 2023 relèvent de projections dépendant d'hypothèses, et non de prévisions. Chaque indicateur est défini dans l'application afin que le lecteur sache précisément ce qu'il consulte.
 
 ## Ce que montre l'application
 

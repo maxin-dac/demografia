@@ -26,6 +26,7 @@ Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Offici
 ## Table of contents
 
 - [The project](#the-project)
+- [Questions the project answers](#questions-the-project-answers)
 - [What the app shows](#what-the-app-shows)
 - [Reading the numbers](#reading-the-numbers)
 - [Live demo](#live-demo)
@@ -45,6 +46,16 @@ Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Offici
 A territory's population grows naturally when births outnumber deaths, and shrinks when they don't. That tipping point is already behind much of Europe and East Asia, and it is spreading to other regions of the world.
 
 Demografia puts these dynamics one click away: one indicator, one map, one country, and you can see in seconds where the population is still growing "naturally" and where it has started to decline.
+
+## Questions the project answers
+
+Is a territory gaining or losing inhabitants through births and deaths alone? Demografia answers that question for 236 countries and territories, drawing on the series published by the United Nations since 1950.
+
+The world map identifies territories whose natural balance remains positive, those that have entered decline, and how that frontier moves from one year to the next. Comparisons can be made by rate, to neutralise differences in size, or by volume, to measure the actual scale of each trend. The associated rankings show how the picture shifts from one decade to the next.
+
+The country page establishes when deaths lastingly overtake births in each territory, separates isolated dips from a genuine reversal, and presents UN projections through 2100. The compare page sets up to eight territories side by side to see which tips first and at what pace.
+
+Scope is stated explicitly as well. The natural balance excludes migration: a population may grow despite a negative balance, or shrink despite a positive one. Figures after 2023 are projections based on assumptions, not forecasts. Every indicator is defined in the app so readers know precisely what they are looking at.
 
 ## What the app shows
 
